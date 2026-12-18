@@ -1,0 +1,35 @@
+.outer{
+    width: 1200px;
+    height: 160px;
+    border: 2px solid black;
+}
+header{
+    font-size: 20px;
+    height: 30px;
+    width: 1200px;
+    background-color: rgb(223, 220, 220);
+    text-align: center;
+}
+header span{
+    font-size: 20px;
+    color: red;
+    text-align: center;
+}
+.inner inner1{
+    display: inline-block;
+}
+.inner inner2{
+    display: inline-block;
+}
+.inner1 a{
+    text-decoration: none;
+    color: rgb(3, 3, 186);
+    background-color: rgb(122, 211, 236);
+    font-size: 20px;
+}
+.inner2 a{
+    text-decoration: none;
+    color: rgb(3, 3, 186);
+    background-color: rgb(129, 231, 159);
+    font-size: 20px;
+}
